@@ -1,7 +1,8 @@
 # DipGrid-24h — 45bp Mean-Reversion Grid for cbBTC
 
-[![make.fun reward](https://make.fun/badge/btc-race-24h-20261201-1800/Anonymus22/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun rank](https://make.fun/badge/btc-race-24h-20261201-1800/Anonymus22/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Anonymus22/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Anonymus22/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Entry for [BTC Race 24h](https://make.fun/bounty/btc-race-24h-20261201-1800) ($100, top 50, free): a mean-reversion grid bot trading cbBTC/USDC on 1-minute bars with $1,000 of paper money.
 
